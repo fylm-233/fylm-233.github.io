@@ -11,14 +11,14 @@
  *
  * HTTP(S) 环境下前端仍优先使用 fetch 读取 bili.json，本文件不会被请求。
  *
- * 生成时间：2026-11-30T15:48:50+08:00
+ * 生成时间：2026-12-01T09:44:28+08:00
  * ========================================================================== */
 window.BILI_DATA = {
   "uid": 11897608,
   "ok": true,
   "stale": false,
-  "generated_at": "2026-11-30T15:48:50+08:00",
-  "generated_at_ts": 1796024930,
+  "generated_at": "2026-12-01T09:44:28+08:00",
+  "generated_at_ts": 1796089468,
   "source": "bilibili-wbi",
   "limit": 5,
   "user": {
@@ -28,19 +28,19 @@ window.BILI_DATA = {
     "sign": "~One Touhou，One Dream！做东方同人视频重要是开心就好～",
     "level": 6,
     "sex": "保密",
-    "fans": 12705,
+    "fans": 12708,
     "following": 1619
   },
   "stat": {
     "play": 2888387,
-    "like": 288675,
-    "video_count": 168
+    "like": 288811,
+    "video_count": 169
   },
   "partitions": [
     {
       "tid": 1,
       "name": "动画",
-      "count": 158
+      "count": 159
     },
     {
       "tid": 160,
@@ -65,6 +65,18 @@ window.BILI_DATA = {
   ],
   "videos": [
     {
+      "bvid": "BV1Wc1XzpE6P",
+      "aid": 117705541814957,
+      "title": "【终末地】小刻来找管理员玩~",
+      "cover": "https://i0.hdslb.com/bfs/archive/c7b0a49caef465ec907eda65bafb5c6b3a52ca98.jpg",
+      "url": "https://www.bilibili.com/video/BV1Wc1XzpE6P",
+      "pubdate": 1796044253,
+      "pubdate_text": "2026-11-30 21:10",
+      "play": 839,
+      "comment": 12,
+      "duration": "00:51"
+    },
+    {
       "bvid": "BV1QWnN69EL2",
       "aid": 117474083277072,
       "title": "【东方】你从河童那淘来的眼镜要摆弄多久啊魔理沙【bilibilionly同人扶持计划】",
@@ -72,7 +84,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1QWnN69EL2",
       "pubdate": 1792512460,
       "pubdate_text": "2026-10-21 00:07",
-      "play": 525846,
+      "play": 525867,
       "comment": 729,
       "duration": "00:31"
     },
@@ -84,7 +96,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1DQH26zEwj",
       "pubdate": 1791432000,
       "pubdate_text": "2026-10-08 12:00",
-      "play": 135992,
+      "play": 136091,
       "comment": 348,
       "duration": "00:44"
     },
@@ -96,7 +108,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1b4ar6mEMU",
       "pubdate": 1790855738,
       "pubdate_text": "2026-10-01 19:55",
-      "play": 41385,
+      "play": 41409,
       "comment": 134,
       "duration": "01:37"
     },
@@ -108,24 +120,20 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1xbtW6UEH6",
       "pubdate": 1788102412,
       "pubdate_text": "2026-08-30 23:06",
-      "play": 127237,
+      "play": 127293,
       "comment": 163,
       "duration": "01:19"
-    },
-    {
-      "bvid": "BV1Yd846yEZn",
-      "aid": 117143102359175,
-      "title": "【东方/人气投票应援】请给小鸡一点爱吧QwQ(mottai描改)【bilibilionly同人扶持计划】",
-      "cover": "https://i0.hdslb.com/bfs/archive/5b0c4821b28cc01f5584c2c3c4057c088a48d10c.jpg",
-      "url": "https://www.bilibili.com/video/BV1Yd846yEZn",
-      "pubdate": 1787462040,
-      "pubdate_text": "2026-08-23 13:14",
-      "play": 8324,
-      "comment": 46,
-      "duration": "02:44"
     }
   ],
   "dynamics": [
+    {
+      "type": "video",
+      "kind": "投稿",
+      "text": "投稿了视频《【终末地】小刻来找管理员玩~》",
+      "url": "https://www.bilibili.com/video/BV1Wc1XzpE6P",
+      "ts": 1796044253,
+      "time_text": "2026-11-30 21:10"
+    },
     {
       "type": "video",
       "kind": "投稿",
@@ -157,14 +165,6 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1xbtW6UEH6",
       "ts": 1788102412,
       "time_text": "2026-08-30 23:06"
-    },
-    {
-      "type": "video",
-      "kind": "投稿",
-      "text": "投稿了视频《【东方/人气投票应援】请给小鸡一点爱吧QwQ(mottai描改)【bilibilionly同人扶持计划】》",
-      "url": "https://www.bilibili.com/video/BV1Yd846yEZn",
-      "ts": 1787462040,
-      "time_text": "2026-08-23 13:14"
     },
     {
       "type": "profile",
