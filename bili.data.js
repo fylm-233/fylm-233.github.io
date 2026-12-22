@@ -11,14 +11,14 @@
  *
  * HTTP(S) 环境下前端仍优先使用 fetch 读取 bili.json，本文件不会被请求。
  *
- * 生成时间：2026-12-21T22:51:50+08:00
+ * 生成时间：2026-12-22T08:21:15+08:00
  * ========================================================================== */
 window.BILI_DATA = {
   "uid": 11897608,
   "ok": true,
   "stale": false,
-  "generated_at": "2026-12-21T22:51:50+08:00",
-  "generated_at_ts": 1797864710,
+  "generated_at": "2026-12-22T08:21:15+08:00",
+  "generated_at_ts": 1797898875,
   "source": "bilibili-wbi",
   "limit": 5,
   "user": {
@@ -33,7 +33,7 @@ window.BILI_DATA = {
   },
   "stat": {
     "play": 2924134,
-    "like": 291446,
+    "like": 291449,
     "video_count": 169
   },
   "partitions": [
@@ -72,7 +72,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1Wc1XzpE6P",
       "pubdate": 1796044253,
       "pubdate_text": "2026-11-30 21:10",
-      "play": 22629,
+      "play": 22633,
       "comment": 45,
       "duration": "00:51"
     },
@@ -84,7 +84,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1QWnN69EL2",
       "pubdate": 1792512460,
       "pubdate_text": "2026-10-21 00:07",
-      "play": 526270,
+      "play": 526272,
       "comment": 724,
       "duration": "00:31"
     },
@@ -96,7 +96,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1DQH26zEwj",
       "pubdate": 1791432000,
       "pubdate_text": "2026-10-08 12:00",
-      "play": 139123,
+      "play": 139155,
       "comment": 350,
       "duration": "00:44"
     },
@@ -108,7 +108,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1b4ar6mEMU",
       "pubdate": 1790855738,
       "pubdate_text": "2026-10-01 19:55",
-      "play": 41953,
+      "play": 41959,
       "comment": 136,
       "duration": "01:37"
     },
@@ -120,7 +120,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1xbtW6UEH6",
       "pubdate": 1788102412,
       "pubdate_text": "2026-08-30 23:06",
-      "play": 129528,
+      "play": 129546,
       "comment": 164,
       "duration": "01:19"
     }
