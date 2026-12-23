@@ -11,14 +11,14 @@
  *
  * HTTP(S) 环境下前端仍优先使用 fetch 读取 bili.json，本文件不会被请求。
  *
- * 生成时间：2026-12-23T06:55:06+08:00
+ * 生成时间：2026-12-23T13:44:49+08:00
  * ========================================================================== */
 window.BILI_DATA = {
   "uid": 11897608,
   "ok": true,
   "stale": false,
-  "generated_at": "2026-12-23T06:55:06+08:00",
-  "generated_at_ts": 1797980106,
+  "generated_at": "2026-12-23T13:44:49+08:00",
+  "generated_at_ts": 1798004689,
   "source": "bilibili-wbi",
   "limit": 5,
   "user": {
@@ -32,8 +32,8 @@ window.BILI_DATA = {
     "following": 1621
   },
   "stat": {
-    "play": 2924508,
-    "like": 291481,
+    "play": 2925283,
+    "like": 291493,
     "video_count": 169
   },
   "partitions": [
@@ -72,7 +72,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1Wc1XzpE6P",
       "pubdate": 1796044253,
       "pubdate_text": "2026-11-30 21:10",
-      "play": 22660,
+      "play": 22667,
       "comment": 44,
       "duration": "00:51"
     },
@@ -84,7 +84,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1QWnN69EL2",
       "pubdate": 1792512460,
       "pubdate_text": "2026-10-21 00:07",
-      "play": 526284,
+      "play": 526286,
       "comment": 724,
       "duration": "00:31"
     },
@@ -96,7 +96,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1DQH26zEwj",
       "pubdate": 1791432000,
       "pubdate_text": "2026-10-08 12:00",
-      "play": 139249,
+      "play": 139277,
       "comment": 350,
       "duration": "00:44"
     },
@@ -108,7 +108,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1b4ar6mEMU",
       "pubdate": 1790855738,
       "pubdate_text": "2026-10-01 19:55",
-      "play": 41986,
+      "play": 41991,
       "comment": 136,
       "duration": "01:37"
     },
@@ -120,7 +120,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1xbtW6UEH6",
       "pubdate": 1788102412,
       "pubdate_text": "2026-08-30 23:06",
-      "play": 129609,
+      "play": 129624,
       "comment": 164,
       "duration": "01:19"
     }
