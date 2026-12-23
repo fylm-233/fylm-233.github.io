@@ -11,14 +11,14 @@
  *
  * HTTP(S) 环境下前端仍优先使用 fetch 读取 bili.json，本文件不会被请求。
  *
- * 生成时间：2026-12-23T13:44:49+08:00
+ * 生成时间：2026-12-23T21:31:27+08:00
  * ========================================================================== */
 window.BILI_DATA = {
   "uid": 11897608,
   "ok": true,
   "stale": false,
-  "generated_at": "2026-12-23T13:44:49+08:00",
-  "generated_at_ts": 1798004689,
+  "generated_at": "2026-12-23T21:31:27+08:00",
+  "generated_at_ts": 1798032687,
   "source": "bilibili-wbi",
   "limit": 5,
   "user": {
@@ -28,19 +28,19 @@ window.BILI_DATA = {
     "sign": "~One Touhou，One Dream！做东方同人视频重要是开心就好～",
     "level": 6,
     "sex": "保密",
-    "fans": 12789,
+    "fans": 12794,
     "following": 1621
   },
   "stat": {
     "play": 2925283,
-    "like": 291493,
-    "video_count": 169
+    "like": 291640,
+    "video_count": 170
   },
   "partitions": [
     {
       "tid": 1,
       "name": "动画",
-      "count": 159
+      "count": 160
     },
     {
       "tid": 160,
@@ -65,6 +65,18 @@ window.BILI_DATA = {
   ],
   "videos": [
     {
+      "bvid": "BV1j7UDzCE53",
+      "aid": 117835128898732,
+      "title": "这个UP做东方视频的第十年这样二创？！",
+      "cover": "https://i0.hdslb.com/bfs/archive/fed37da87941b892e968c803cbec10ba15376699.jpg",
+      "url": "https://www.bilibili.com/video/BV1j7UDzCE53",
+      "pubdate": 1798021579,
+      "pubdate_text": "2026-12-23 18:26",
+      "play": 360,
+      "comment": 26,
+      "duration": "04:25"
+    },
+    {
       "bvid": "BV1Wc1XzpE6P",
       "aid": 117705541814957,
       "title": "【终末地】小刻来找管理员玩~",
@@ -72,7 +84,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1Wc1XzpE6P",
       "pubdate": 1796044253,
       "pubdate_text": "2026-11-30 21:10",
-      "play": 22667,
+      "play": 22679,
       "comment": 44,
       "duration": "00:51"
     },
@@ -84,7 +96,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1QWnN69EL2",
       "pubdate": 1792512460,
       "pubdate_text": "2026-10-21 00:07",
-      "play": 526286,
+      "play": 526303,
       "comment": 724,
       "duration": "00:31"
     },
@@ -96,7 +108,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1DQH26zEwj",
       "pubdate": 1791432000,
       "pubdate_text": "2026-10-08 12:00",
-      "play": 139277,
+      "play": 139321,
       "comment": 350,
       "duration": "00:44"
     },
@@ -108,24 +120,20 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1b4ar6mEMU",
       "pubdate": 1790855738,
       "pubdate_text": "2026-10-01 19:55",
-      "play": 41991,
+      "play": 41999,
       "comment": 136,
       "duration": "01:37"
-    },
-    {
-      "bvid": "BV1xbtW6UEH6",
-      "aid": 117185062175486,
-      "title": "【初音未来】将棋一番！但是由miku来下棋！【bilibilionly同人扶持计划】",
-      "cover": "https://i0.hdslb.com/bfs/archive/4fe2add05d81f38c05eead78ac0dd3a39fcff033.jpg",
-      "url": "https://www.bilibili.com/video/BV1xbtW6UEH6",
-      "pubdate": 1788102412,
-      "pubdate_text": "2026-08-30 23:06",
-      "play": 129624,
-      "comment": 164,
-      "duration": "01:19"
     }
   ],
   "dynamics": [
+    {
+      "type": "video",
+      "kind": "投稿",
+      "text": "投稿了视频《这个UP做东方视频的第十年这样二创？！》",
+      "url": "https://www.bilibili.com/video/BV1j7UDzCE53",
+      "ts": 1798021579,
+      "time_text": "2026-12-23 18:26"
+    },
     {
       "type": "video",
       "kind": "投稿",
@@ -157,14 +165,6 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1b4ar6mEMU",
       "ts": 1790855738,
       "time_text": "2026-10-01 19:55"
-    },
-    {
-      "type": "video",
-      "kind": "投稿",
-      "text": "投稿了视频《【初音未来】将棋一番！但是由miku来下棋！【bilibilionly同人扶持计划】》",
-      "url": "https://www.bilibili.com/video/BV1xbtW6UEH6",
-      "ts": 1788102412,
-      "time_text": "2026-08-30 23:06"
     },
     {
       "type": "profile",
