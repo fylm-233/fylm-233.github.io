@@ -11,14 +11,14 @@
  *
  * HTTP(S) 环境下前端仍优先使用 fetch 读取 bili.json，本文件不会被请求。
  *
- * 生成时间：2026-12-27T05:38:12+08:00
+ * 生成时间：2026-12-27T13:24:39+08:00
  * ========================================================================== */
 window.BILI_DATA = {
   "uid": 11897608,
   "ok": true,
   "stale": false,
-  "generated_at": "2026-12-27T05:38:12+08:00",
-  "generated_at_ts": 1798321092,
+  "generated_at": "2026-12-27T13:24:39+08:00",
+  "generated_at_ts": 1798349079,
   "source": "bilibili-wbi",
   "limit": 5,
   "user": {
@@ -28,12 +28,12 @@ window.BILI_DATA = {
     "sign": "~One Touhou，One Dream！做东方同人视频重要是开心就好～",
     "level": 6,
     "sex": "保密",
-    "fans": 12940,
+    "fans": 12963,
     "following": 1624
   },
   "stat": {
-    "play": 2929811,
-    "like": 292736,
+    "play": 2931988,
+    "like": 292967,
     "video_count": 170
   },
   "partitions": [
@@ -72,8 +72,8 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1j7UDzCE53",
       "pubdate": 1798021579,
       "pubdate_text": "2026-12-23 18:26",
-      "play": 4942,
-      "comment": 75,
+      "play": 6152,
+      "comment": 81,
       "duration": "04:25"
     },
     {
@@ -84,7 +84,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1Wc1XzpE6P",
       "pubdate": 1796044253,
       "pubdate_text": "2026-11-30 21:10",
-      "play": 22791,
+      "play": 22819,
       "comment": 44,
       "duration": "00:51"
     },
@@ -96,7 +96,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1QWnN69EL2",
       "pubdate": 1792512460,
       "pubdate_text": "2026-10-21 00:07",
-      "play": 526508,
+      "play": 526548,
       "comment": 725,
       "duration": "00:31"
     },
@@ -108,7 +108,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1DQH26zEwj",
       "pubdate": 1791432000,
       "pubdate_text": "2026-10-08 12:00",
-      "play": 139714,
+      "play": 139748,
       "comment": 350,
       "duration": "00:44"
     },
@@ -120,7 +120,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1b4ar6mEMU",
       "pubdate": 1790855738,
       "pubdate_text": "2026-10-01 19:55",
-      "play": 42105,
+      "play": 42129,
       "comment": 136,
       "duration": "01:37"
     }
