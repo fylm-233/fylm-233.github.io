@@ -11,14 +11,14 @@
  *
  * HTTP(S) 环境下前端仍优先使用 fetch 读取 bili.json，本文件不会被请求。
  *
- * 生成时间：2026-12-29T09:42:57+08:00
+ * 生成时间：2026-12-29T22:51:54+08:00
  * ========================================================================== */
 window.BILI_DATA = {
   "uid": 11897608,
   "ok": true,
   "stale": false,
-  "generated_at": "2026-12-29T09:42:57+08:00",
-  "generated_at_ts": 1798508577,
+  "generated_at": "2026-12-29T22:51:54+08:00",
+  "generated_at_ts": 1798555914,
   "source": "bilibili-wbi",
   "limit": 5,
   "user": {
@@ -28,12 +28,12 @@ window.BILI_DATA = {
     "sign": "~One Touhou，One Dream！做东方同人视频重要是开心就好～",
     "level": 6,
     "sex": "保密",
-    "fans": 13040,
+    "fans": 13052,
     "following": 1624
   },
   "stat": {
-    "play": 2936584,
-    "like": 293581,
+    "play": 2938637,
+    "like": 293667,
     "video_count": 170
   },
   "partitions": [
@@ -67,13 +67,13 @@ window.BILI_DATA = {
     {
       "bvid": "BV1j7UDzCE53",
       "aid": 117835128898732,
-      "title": "我做东方二创的第十年，我做了这些东方二创【2026年度画师总结】",
+      "title": "我做东方二创的第十年，我做了这些东方二创【画师年终总结】",
       "cover": "https://i2.hdslb.com/bfs/archive/836cd0a21e53fcc28141de51a6534b900f63a39c.jpg",
       "url": "https://www.bilibili.com/video/BV1j7UDzCE53",
       "pubdate": 1798021579,
       "pubdate_text": "2026-12-23 18:26",
-      "play": 9696,
-      "comment": 95,
+      "play": 9842,
+      "comment": 98,
       "duration": "04:25"
     },
     {
@@ -84,7 +84,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1Wc1XzpE6P",
       "pubdate": 1796044253,
       "pubdate_text": "2026-11-30 21:10",
-      "play": 22887,
+      "play": 22892,
       "comment": 44,
       "duration": "00:51"
     },
@@ -96,7 +96,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1QWnN69EL2",
       "pubdate": 1792512460,
       "pubdate_text": "2026-10-21 00:07",
-      "play": 526684,
+      "play": 526696,
       "comment": 725,
       "duration": "00:31"
     },
@@ -108,7 +108,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1DQH26zEwj",
       "pubdate": 1791432000,
       "pubdate_text": "2026-10-08 12:00",
-      "play": 139901,
+      "play": 139946,
       "comment": 351,
       "duration": "00:44"
     },
@@ -120,8 +120,8 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1b4ar6mEMU",
       "pubdate": 1790855738,
       "pubdate_text": "2026-10-01 19:55",
-      "play": 42213,
-      "comment": 136,
+      "play": 42234,
+      "comment": 138,
       "duration": "01:37"
     }
   ],
@@ -129,7 +129,7 @@ window.BILI_DATA = {
     {
       "type": "video",
       "kind": "投稿",
-      "text": "投稿了视频《我做东方二创的第十年，我做了这些东方二创【2026年度画师总结】》",
+      "text": "投稿了视频《我做东方二创的第十年，我做了这些东方二创【画师年终总结】》",
       "url": "https://www.bilibili.com/video/BV1j7UDzCE53",
       "ts": 1798021579,
       "time_text": "2026-12-23 18:26"
