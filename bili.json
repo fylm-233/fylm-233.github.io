@@ -2,8 +2,8 @@
   "uid": 11897608,
   "ok": true,
   "stale": false,
-  "generated_at": "2026-12-31T13:57:32+08:00",
-  "generated_at_ts": 1798696652,
+  "generated_at": "2026-12-31T22:17:27+08:00",
+  "generated_at_ts": 1798726647,
   "source": "bilibili-wbi",
   "limit": 5,
   "user": {
@@ -13,19 +13,19 @@
     "sign": "~One Touhou，One Dream！做东方同人视频重要是开心就好～",
     "level": 6,
     "sex": "保密",
-    "fans": 13073,
+    "fans": 13096,
     "following": 1626
   },
   "stat": {
     "play": 2939703,
-    "like": 293846,
-    "video_count": 170
+    "like": 294067,
+    "video_count": 171
   },
   "partitions": [
     {
       "tid": 1,
       "name": "动画",
-      "count": 160
+      "count": 161
     },
     {
       "tid": 160,
@@ -50,6 +50,18 @@
   ],
   "videos": [
     {
+      "bvid": "BV1H224zUEvM",
+      "aid": 117881215913347,
+      "title": "【东方】202⑥？=》7！新年快乐！",
+      "cover": "https://i2.hdslb.com/bfs/archive/63fa0dd47838f76c2e43471ca65da527fae709d7.jpg",
+      "url": "https://www.bilibili.com/video/BV1H224zUEvM",
+      "pubdate": 1798724764,
+      "pubdate_text": "2026-12-31 21:46",
+      "play": 82,
+      "comment": 7,
+      "duration": "00:12"
+    },
+    {
       "bvid": "BV1j7UDzCE53",
       "aid": 117835128898732,
       "title": "我做东方二创的第十年，我做了这些东方二创【画师年终总结】",
@@ -57,8 +69,8 @@
       "url": "https://www.bilibili.com/video/BV1j7UDzCE53",
       "pubdate": 1798021579,
       "pubdate_text": "2026-12-23 18:26",
-      "play": 10471,
-      "comment": 102,
+      "play": 11197,
+      "comment": 105,
       "duration": "04:25"
     },
     {
@@ -69,7 +81,7 @@
       "url": "https://www.bilibili.com/video/BV1Wc1XzpE6P",
       "pubdate": 1796044253,
       "pubdate_text": "2026-11-30 21:10",
-      "play": 22930,
+      "play": 22955,
       "comment": 44,
       "duration": "00:51"
     },
@@ -81,7 +93,7 @@
       "url": "https://www.bilibili.com/video/BV1QWnN69EL2",
       "pubdate": 1792512460,
       "pubdate_text": "2026-10-21 00:07",
-      "play": 526738,
+      "play": 526768,
       "comment": 725,
       "duration": "00:31"
     },
@@ -93,24 +105,20 @@
       "url": "https://www.bilibili.com/video/BV1DQH26zEwj",
       "pubdate": 1791432000,
       "pubdate_text": "2026-10-08 12:00",
-      "play": 140082,
+      "play": 140158,
       "comment": 351,
       "duration": "00:44"
-    },
-    {
-      "bvid": "BV1b4ar6mEMU",
-      "aid": 117365517847076,
-      "title": "【元祖!东方project】相约在八云家咖啡店见面（东方x邦邦二创）",
-      "cover": "https://i2.hdslb.com/bfs/archive/3fa82707701e0edbb1204c1402e72330d5316af0.jpg",
-      "url": "https://www.bilibili.com/video/BV1b4ar6mEMU",
-      "pubdate": 1790855738,
-      "pubdate_text": "2026-10-01 19:55",
-      "play": 42270,
-      "comment": 138,
-      "duration": "01:37"
     }
   ],
   "dynamics": [
+    {
+      "type": "video",
+      "kind": "投稿",
+      "text": "投稿了视频《【东方】202⑥？=》7！新年快乐！》",
+      "url": "https://www.bilibili.com/video/BV1H224zUEvM",
+      "ts": 1798724764,
+      "time_text": "2026-12-31 21:46"
+    },
     {
       "type": "video",
       "kind": "投稿",
@@ -142,14 +150,6 @@
       "url": "https://www.bilibili.com/video/BV1DQH26zEwj",
       "ts": 1791432000,
       "time_text": "2026-10-08 12:00"
-    },
-    {
-      "type": "video",
-      "kind": "投稿",
-      "text": "投稿了视频《【元祖!东方project】相约在八云家咖啡店见面（东方x邦邦二创）》",
-      "url": "https://www.bilibili.com/video/BV1b4ar6mEMU",
-      "ts": 1790855738,
-      "time_text": "2026-10-01 19:55"
     },
     {
       "type": "profile",
