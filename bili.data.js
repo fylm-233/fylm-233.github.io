@@ -11,14 +11,14 @@
  *
  * HTTP(S) 环境下前端仍优先使用 fetch 读取 bili.json，本文件不会被请求。
  *
- * 生成时间：2027-01-01T14:25:29+08:00
+ * 生成时间：2027-01-02T03:42:57+08:00
  * ========================================================================== */
 window.BILI_DATA = {
   "uid": 11897608,
   "ok": true,
   "stale": false,
-  "generated_at": "2027-01-01T14:25:29+08:00",
-  "generated_at_ts": 1798784729,
+  "generated_at": "2027-01-02T03:42:57+08:00",
+  "generated_at_ts": 1798832577,
   "source": "bilibili-wbi",
   "limit": 5,
   "user": {
@@ -28,19 +28,19 @@ window.BILI_DATA = {
     "sign": "~One Touhou，One Dream！做东方同人视频重要是开心就好～",
     "level": 6,
     "sex": "保密",
-    "fans": 13117,
+    "fans": 13130,
     "following": 1626
   },
   "stat": {
     "play": 2941816,
-    "like": 294498,
-    "video_count": 171
+    "like": 294688,
+    "video_count": 172
   },
   "partitions": [
     {
       "tid": 1,
       "name": "动画",
-      "count": 161
+      "count": 162
     },
     {
       "tid": 160,
@@ -65,6 +65,18 @@ window.BILI_DATA = {
   ],
   "videos": [
     {
+      "bvid": "BV1xf2qznENK",
+      "aid": 117887406706375,
+      "title": "我联合了6+7个绘画up制作跨年67",
+      "cover": "https://i2.hdslb.com/bfs/archive/2236c7a374ef4d72d5f367083793302c076a7090.jpg",
+      "url": "https://www.bilibili.com/video/BV1xf2qznENK",
+      "pubdate": 1798819292,
+      "pubdate_text": "2027-01-02 00:01",
+      "play": 469,
+      "comment": 29,
+      "duration": "01:16"
+    },
+    {
       "bvid": "BV1H224zUEvM",
       "aid": 117881215913347,
       "title": "【东方】202⑥？=》7！新年快乐！",
@@ -72,8 +84,8 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1H224zUEvM",
       "pubdate": 1798724764,
       "pubdate_text": "2026-12-31 21:46",
-      "play": 1023,
-      "comment": 21,
+      "play": 1266,
+      "comment": 23,
       "duration": "00:12"
     },
     {
@@ -84,8 +96,8 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1j7UDzCE53",
       "pubdate": 1798021579,
       "pubdate_text": "2026-12-23 18:26",
-      "play": 12254,
-      "comment": 107,
+      "play": 13018,
+      "comment": 108,
       "duration": "04:25"
     },
     {
@@ -96,7 +108,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1Wc1XzpE6P",
       "pubdate": 1796044253,
       "pubdate_text": "2026-11-30 21:10",
-      "play": 22978,
+      "play": 22995,
       "comment": 44,
       "duration": "00:51"
     },
@@ -108,24 +120,20 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1QWnN69EL2",
       "pubdate": 1792512460,
       "pubdate_text": "2026-10-21 00:07",
-      "play": 526805,
+      "play": 526847,
       "comment": 725,
       "duration": "00:31"
-    },
-    {
-      "bvid": "BV1DQH26zEwj",
-      "aid": 117400867439491,
-      "title": "【普瑞赛斯】𝗪𝗢𝗡𝗗𝗘𝗥【手搓动画大赛】",
-      "cover": "https://i1.hdslb.com/bfs/archive/3deb21e517468de2a8803ee1d4eb1902c14e2724.jpg",
-      "url": "https://www.bilibili.com/video/BV1DQH26zEwj",
-      "pubdate": 1791432000,
-      "pubdate_text": "2026-10-08 12:00",
-      "play": 140240,
-      "comment": 351,
-      "duration": "00:44"
     }
   ],
   "dynamics": [
+    {
+      "type": "video",
+      "kind": "投稿",
+      "text": "投稿了视频《我联合了6+7个绘画up制作跨年67》",
+      "url": "https://www.bilibili.com/video/BV1xf2qznENK",
+      "ts": 1798819292,
+      "time_text": "2027-01-02 00:01"
+    },
     {
       "type": "video",
       "kind": "投稿",
@@ -157,14 +165,6 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1QWnN69EL2",
       "ts": 1792512460,
       "time_text": "2026-10-21 00:07"
-    },
-    {
-      "type": "video",
-      "kind": "投稿",
-      "text": "投稿了视频《【普瑞赛斯】𝗪𝗢𝗡𝗗𝗘𝗥【手搓动画大赛】》",
-      "url": "https://www.bilibili.com/video/BV1DQH26zEwj",
-      "ts": 1791432000,
-      "time_text": "2026-10-08 12:00"
     },
     {
       "type": "profile",
