@@ -11,14 +11,14 @@
  *
  * HTTP(S) 环境下前端仍优先使用 fetch 读取 bili.json，本文件不会被请求。
  *
- * 生成时间：2027-01-02T03:42:57+08:00
+ * 生成时间：2027-01-02T13:48:10+08:00
  * ========================================================================== */
 window.BILI_DATA = {
   "uid": 11897608,
   "ok": true,
   "stale": false,
-  "generated_at": "2027-01-02T03:42:57+08:00",
-  "generated_at_ts": 1798832577,
+  "generated_at": "2027-01-02T13:48:10+08:00",
+  "generated_at_ts": 1798868890,
   "source": "bilibili-wbi",
   "limit": 5,
   "user": {
@@ -28,12 +28,12 @@ window.BILI_DATA = {
     "sign": "~One Touhou，One Dream！做东方同人视频重要是开心就好～",
     "level": 6,
     "sex": "保密",
-    "fans": 13130,
+    "fans": 13136,
     "following": 1626
   },
   "stat": {
-    "play": 2941816,
-    "like": 294688,
+    "play": 2945129,
+    "like": 294821,
     "video_count": 172
   },
   "partitions": [
@@ -72,8 +72,8 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1xf2qznENK",
       "pubdate": 1798819292,
       "pubdate_text": "2027-01-02 00:01",
-      "play": 469,
-      "comment": 29,
+      "play": 1011,
+      "comment": 38,
       "duration": "01:16"
     },
     {
@@ -84,7 +84,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1H224zUEvM",
       "pubdate": 1798724764,
       "pubdate_text": "2026-12-31 21:46",
-      "play": 1266,
+      "play": 1329,
       "comment": 23,
       "duration": "00:12"
     },
@@ -96,8 +96,8 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1j7UDzCE53",
       "pubdate": 1798021579,
       "pubdate_text": "2026-12-23 18:26",
-      "play": 13018,
-      "comment": 108,
+      "play": 13553,
+      "comment": 109,
       "duration": "04:25"
     },
     {
@@ -108,7 +108,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1Wc1XzpE6P",
       "pubdate": 1796044253,
       "pubdate_text": "2026-11-30 21:10",
-      "play": 22995,
+      "play": 23003,
       "comment": 44,
       "duration": "00:51"
     },
@@ -120,7 +120,7 @@ window.BILI_DATA = {
       "url": "https://www.bilibili.com/video/BV1QWnN69EL2",
       "pubdate": 1792512460,
       "pubdate_text": "2026-10-21 00:07",
-      "play": 526847,
+      "play": 526866,
       "comment": 725,
       "duration": "00:31"
     }
